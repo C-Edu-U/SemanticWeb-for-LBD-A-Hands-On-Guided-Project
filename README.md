@@ -64,8 +64,8 @@ Sections 0 to 13 do not need Ollama. Without it, section 14 runs in an offline d
 ## Getting started
 
 ```bash
-git clone https://github.com/C-Edu-U/-Semantic-Web-for-LBD-A-Hands-On-Guided-Project.git
-cd -- -Semantic-Web-for-LBD-A-Hands-On-Guided-Project
+git clone https://github.com/C-Edu-U/Semantic-Web-for-LBD-A-Hands-On-Guided-Project.git
+cd Semantic-Web-for-LBD-A-Hands-On-Guided-Project
 
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
