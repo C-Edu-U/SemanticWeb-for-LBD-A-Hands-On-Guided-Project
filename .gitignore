@@ -1,0 +1,8 @@
+# Downloaded by the notebook (the IFC model) and produced by it (Turtle, TriG files)
+data/
+output/
+
+# Local environment and Jupyter state
+.venv/
+.ipynb_checkpoints/
+__pycache__/

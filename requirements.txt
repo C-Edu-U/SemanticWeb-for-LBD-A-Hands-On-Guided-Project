@@ -1,0 +1,12 @@
+# Libraries used by SemanticWeb_and_LBD_Guided_Project.ipynb
+# Tested with Python 3.12: ifcopenshell 0.9.0, rdflib 7.6.0, pyshacl 0.40.2, owlrl 7.6.2,
+# pyoxigraph 0.5.13, pandas 3.1.2
+ifcopenshell>=0.8
+rdflib>=7.0
+pyshacl>=0.26
+owlrl>=6.0.2
+pyoxigraph>=0.4
+pandas>=2.2
+
+# To run the notebook
+jupyterlab>=4.0
