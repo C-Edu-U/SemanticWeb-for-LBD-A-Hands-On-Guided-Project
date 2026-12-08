@@ -101,6 +101,13 @@ BSI (2020) "Duplex Apartment Test Files," buildingSMART International, https://g
 
 All camera observations in the notebook are **simulated** for teaching purposes and are labelled as such inside the data.
 
+## License
+
+- **Code** (the code in the notebook, including the exercise solutions, and `requirements.txt`): [MIT License](LICENSE).
+- **Written material** (the explanations in the notebook, this README and the glossary): [Creative Commons Attribution 4.0 International](LICENSE-CC-BY-4.0.txt). You may share and adapt it, as long as you credit the author.
+
+The building model is not covered by these licenses; it keeps its own, described above.
+
 ## Author
 
 Carlos Eduardo Ugarteche Virhuez
